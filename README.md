@@ -33,7 +33,7 @@ Documentation is at https://godoc.org/github.com/wealdtech/go-bytesutil
 
 ## Maintainers
 
-Jim McDonald: [@mcdee](https://github.com/mcdee).
+Chris Berry: [@bez625](https://github.com/Bez625).
 
 ## Contribute
 
